@@ -1,4 +1,6 @@
-<img src= "https://i.pinimg.com/1200x/a8/24/74/a82474dcbda77302ea10d8cb7302a377.jpg"/>
+<p align="center">
+<img src= "https://i.pinimg.com/1200x/a8/24/74/a82474dcbda77302ea10d8cb7302a377.jpg" width="700px" height="200px"/>
+</p>
 
 ### Yooo, im nicolas, a software engineer who speend almost all time in the internet
 ```
