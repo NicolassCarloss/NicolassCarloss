@@ -1,16 +1,33 @@
-## Hi there 👋
+<img src= "https://i.pinimg.com/1200x/a8/24/74/a82474dcbda77302ea10d8cb7302a377.jpg"/>
+
+### Yooo, im nicolas, a software engineer who speend almost all time in the internet
+```
+{
+  "name": "Nicolas",
+  "age": 20,
+  "career": "Software Engineer",
+  "from": "🇨🇴",
+  "Lang": 🇪🇸/🇺🇸",
+  "mood": "😮‍💨",
+  "fav_game": "Geometry Dash",
+
+  "Hobbies": [
+     "Gym",
+     "Chess",
+     "Cook",
+     "Friends",
+  ],
+
+  "status": "Always learning"
+}
+```
+
+# Technologies & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,rust,mysql,linux,bash,django,react,git,docker" />
+</p>
 
 <!--
-**NicolassCarloss/NicolassCarloss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Vacio
 -->
