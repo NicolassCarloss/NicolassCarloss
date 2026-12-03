@@ -3,7 +3,7 @@
 </p>
 
 ### Yooo, im nicolas, a software engineer who speend almost all time in the internet
-```
+```json
 {
   "name": "Nicolas",
   "age": 20,
