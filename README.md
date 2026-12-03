@@ -9,15 +9,15 @@
   "age": 20,
   "career": "Software Engineer",
   "location": "Colombia",
-  "Lang": "🇪🇸/🇺🇸",
+  "lang": "🇪🇸/🇺🇸",
   "mood": "😮‍💨",
   "fav_game": "Geometry Dash",
 
-  "Hobbies": [
+  "hobbies": [
      "Gym",
      "Chess",
      "Cook",
-     "Friends",
+     "Friends"
   ],
 
   "status": "Always learning"
