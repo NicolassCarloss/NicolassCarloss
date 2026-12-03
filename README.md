@@ -20,7 +20,7 @@
      "Friends"
   ],
 
-  "status": "Always learning"
+  "status": "learning"
 }
 ```
 
